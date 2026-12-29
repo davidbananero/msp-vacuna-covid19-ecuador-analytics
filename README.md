@@ -32,10 +32,10 @@ Este proyecto tiene un enfoque **estrictamente descriptivo**. El objetivo es doc
 ## 3. Vistas del Dashboard (Tableau Public)
 
 ### Mapa de vacunación por provincia
-![Mapa de vacunación COVID-19 en Ecuador](dashboards/01_Mapa_de_Vacunacion.png)
+![Mapa de vacunación COVID-19 en Ecuador](dashboards/02_Mapa_de_Vacunacion.png)
 
 ### Velocidad de inmunización y demanda semanal
-![Velocidad de inmunización por vacuna](dashboards/05__Flujo_de_Vacunacion.png)
+![Velocidad de inmunización por vacuna](dashboards/05_Flujo_de_Vacunacion.png)
 
 ### Matriz de brecha de seguimiento por provincia
 ![Matriz de brecha de seguimiento por provincia](dashboards/04_Esquema_Completado_tabla.png)
