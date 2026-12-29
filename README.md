@@ -37,8 +37,8 @@ Este proyecto tiene un enfoque **estrictamente descriptivo**. El objetivo es doc
 ### Velocidad de inmunización y demanda semanal
 ![Velocidad de inmunización por vacuna](dashboards/05_Flujo_de_Vacunacion.png)
 
-### Matriz de brecha de seguimiento por provincia
-![Matriz de brecha de seguimiento por provincia](dashboang)
+### Esquemas completados por provincia
+![Matriz de brecha de seguimiento por provincia](dashboards/06_Total_Vacunas_Aplicadas.png)
 
 ---
 
